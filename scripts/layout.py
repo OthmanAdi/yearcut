@@ -14,7 +14,7 @@ _THEMES = {
     "rose": ("#f0d7d2", "#471e2a"),
 }
 
-# Measured change points, in frames at 27.94 fps. The last entry of each
+# Portrait change points, in frames at 27.94 fps. The last entry of each
 # row is the landing. The final arrangement holds for another 24 frames.
 _RUNS = (
     (0, 3, 4, 10, 13, 17, 19, 22, 26, 28),

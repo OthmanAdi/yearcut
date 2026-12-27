@@ -22,7 +22,7 @@ Each burst of photos shrinks into place. The white date disappears. One picture 
   <img src="assets/paper.png" width="39%" alt="The final six pictures. Coffee, a dog, a coast, a diving board, a cabin and fireworks.">
 </p>
 
-The gallery runs at 12 cuts a second during the bursts. The default portrait export keeps the [original 12.17-second rhythm](docs/style.md) with six populated groups. A single picture per group works too. Each one moves through the same steps.
+The gallery runs at 12 cuts a second during the bursts. With all six groups filled, the [default portrait export lasts 12.17 seconds](docs/style.md). One picture per group is enough.
 
 ## Install Yearcut
 
@@ -113,9 +113,9 @@ Yearcut's renderer reads local files. It has no upload step or remote API. Your 
 
 Yes. Run the same command directly. Python assembles the photos. FFmpeg encodes the result. The agent helps choose and revise the shots.
 
-## Source and verification
+## Timing and verification
 
-The six-window motion was studied from [Ashley L’s year recap](https://www.instagram.com/p/Dgx_TGhBudo/). [Read the timings, variations and limits](docs/style.md). All visuals here were generated for this project. The original reel and music are excluded.
+The [layout guide](docs/style.md) shows when each photo lands and how to change the pace. The gallery uses images generated for this project.
 
 Run `python -B -m unittest discover -s tests` to check the local implementation. See [the operating notes](docs/verification.md) for what was measured and what remains untested.
 

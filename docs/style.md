@@ -4,11 +4,11 @@ In Yearcut, each new photograph arrives a step closer to its final position. A s
 
 [See the finished portrait](../assets/paper.png) · [Watch the moving example](../assets/paper.gif) · [Edit a plan](recipes.md)
 
-## The six-window reference
+## Six-window portrait timing
 
-I studied [Ashley L’s Instagram year recap](https://www.instagram.com/p/Dgx_TGhBudo/) to understand the edit. The measured portrait track had 340 frames at 27.94 fps. The visible changes clustered into 103 states. Some neighboring states could be different poses or crops of one shot. **You do not need 103 separate photos.** Yearcut uses an independent implementation and original example artwork. It contains none of the reference footage, soundtrack or project files. There is no affiliation with the creator.
+With all six groups filled, the default portrait runs for 340 frames at 27.94 fps. The animation has 103 steps. You can use as few as six photos because a single picture can move through several steps.
 
-The default applies these timings with all six groups present and no duration override.
+These timings apply when you leave the duration at its default.
 
 | Window | Starts | Lands | States | Portrait destination at 1080 × 1920 |
 |---|---:|---:|---:|---|
@@ -21,8 +21,7 @@ The default applies these timings with all six groups present and no duration ov
 
 - The paper stays still. Its approximate color is `#DFDBCF` and the ink is `#28241A`. The top line, reply and year are staggered. The small permanent month labels are in place from the opening frame.
 - Each moving crop starts at 0, 555 and measures 1080 × 810. It settles into a 422 × 316 tile. Straight edges and a single layer of light text make the cuts do most of the work. On bright photos the renderer adapts a thin edge to keep the words readable.
-- Most cuts are about 107 ms apart. The first run repeats the opening size and skips a later step. The hold after the final landing lasts about 859 ms. See [the layout code](../scripts/layout.py) for all 103 change points. The letterforms use available system fonts. The original font family could not be verified.
-- On the measured reference, cut times matched to the precision of the recorded timestamps. Estimated box coordinates and dimensions differed by up to nine pixels. A reused layout reproduces a rhythm and arrangement. The choice of pictures, crops, fonts and soundtrack changes the result.
+- Most cuts are about 107 ms apart. The first run repeats the opening size and skips a later step. The hold after the final landing lasts about 859 ms. See [the layout code](../scripts/layout.py) for all 103 change points. Yearcut uses fonts available on your system.
 
 ## Different stories
 
