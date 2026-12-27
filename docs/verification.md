@@ -1,14 +1,29 @@
 # Release checks
 
-The production example uses the included 30 illustrated photographs. They were generated for this project and assigned dates for the demonstrations. None is a personal photograph or a still from the reference.
+## The gallery in 1.0.1
 
-| Delivery | Export | Decoded video | README GIF |
-|---|---|---|---|
-| Paper | 1080 × 1920, reference motion | 340 frames, 12.169 seconds | 360 × 640, 167 frames, 12.14 seconds |
-| Rose | 1080 × 1080, gentle motion | 670 frames, 22.333 seconds | 400 × 400, 120 frames, 22.33 seconds |
-| Ink | 1920 × 1080, gentle motion | 223 frames, 7.433 seconds | 576 × 324, 34 frames, 7.38 seconds |
+The README uses 120 original AI-generated photographs with fictional dates. The starter folder still contains 30. The 90 additional pictures are used for the showcase only. The banner brings six batches of 20 pictures into the miniature contact sheet, leaving the lettering still. Each body GIF uses a different selection of 103 pictures.
 
-The three MP4s were decoded with ffprobe. The illustrations in the README use Gifski at quality 82. GIF sampling and repeated-frame merging change displayed frame counts. Each loops from the last held sheet to the next opening. The complete GIFs decoded successfully. Opening, intermediate, landing and final frames were inspected. Use the local MP4 to evaluate original timing.
+| Loop | Photos | GIF size | Decoded frames | Length |
+|---|---:|---|---:|---:|
+| Masthead | 120 | 1248 × 416 | 131 | 11.67 s |
+| Portrait | 103 | 360 × 640 | 113 | 9.75 s |
+| Square | 103 | 400 × 400 | 119 | 10.25 s |
+| Landscape | 103 | 576 × 324 | 111 | 9.58 s |
+
+The three body animations use Yearcut’s layout and paint functions, with a different photograph at every step. The gallery holds each step for 1/12 second, pauses on landings and holds the last page for about 0.83 seconds. The extra photos fill the available steps. Normal exports keep their original timing. The banner is a separate halftone animation for this page.
+
+Gifski encoded the PNG sequences. Repeated frames may merge in the GIF. Opening, intermediate, landing and final frames were inspected. The four loops decoded and all three final layouts matched the original posters before GIF compression. [Browse stills without animation](stills.md).
+
+## Starter album exports
+
+These measurements describe the original silent MP4 exports of the 30 included examples. You can reproduce the layouts and timing using the commands below.
+
+| Delivery | Export | Decoded video |
+|---|---|---|
+| Paper | 1080 × 1920, reference motion | 340 frames, 12.169 seconds |
+| Rose | 1080 × 1080, gentle motion | 670 frames, 22.333 seconds |
+| Ink | 1920 × 1080, gentle motion | 223 frames, 7.433 seconds |
 
 ## Reproduce the checks
 

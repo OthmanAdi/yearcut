@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/yearcut.png" alt="Yearcut, a black and hot pink halftone masthead with a photographer and six miniature prints" width="100%">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/yearcut.png"><img src="assets/banner.gif" alt="Yearcut. Pink and black snapshots race into a six-print strip beside a photographer." width="100%"></picture>
 </p>
 
 # Yearcut · Make a year recap with a coding agent
@@ -14,15 +14,15 @@
 
 Each burst of photos shrinks into place. The white date disappears. One picture stays behind. The next group starts over it until the page is full.
 
-**Motion note** · The first animation has rapid cuts. [Open a still instead](assets/paper.png) or use `--pace gentle`.
+**Rapid cuts** · [View the still gallery](docs/stills.md) or choose `--pace gentle` for a slower export.
 
 <p align="center">
-  <img src="assets/paper.gif" width="39%" alt="Animated vertical year wrap. Thirty photos shrink in steps and leave six pictures on a cream page.">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/paper.png"><img src="assets/paper.gif" width="39%" alt="Animated vertical year wrap. 103 photos shrink in steps and leave six pictures on a cream page."></picture>
   &nbsp;&nbsp;
   <img src="assets/paper.png" width="39%" alt="The final six pictures. Coffee, a dog, a coast, a diving board, a cabin and fireworks.">
 </p>
 
-The portrait preset uses 103 timed visual states over 12.17 seconds when all six groups have media. It can reuse a picture across several steps. A camera roll with six photographs works too.
+The gallery runs at 12 cuts a second during the bursts. The default portrait export keeps the [original 12.17-second rhythm](docs/style.md) with six populated groups. A single picture per group works too. Each one moves through the same steps.
 
 ## Install Yearcut
 
@@ -53,7 +53,7 @@ Install FFmpeg separately if the check reports a missing encoder or probe. Start
 
 ## Make a recap
 
-The included [album](examples/album) contains 30 original AI-generated pictures with fictional dates. The three GIFs in this README are real exports made from those pictures.
+The [starter album](examples/album) has 30 original AI-generated pictures with fictional dates. For this page I added 90 more. Each gallery loop cuts through 103 different photos, then holds on the same final pictures as the starter album. You can use a much smaller collection.
 
 ```sh
 python scripts/yearcut.py make --media examples/album --out ../my-year --title "the year i kept" --subtitle "one good thing"
@@ -78,14 +78,16 @@ python scripts/yearcut.py render ../my-year/plan.json --media examples/album --o
 <table>
 <tr><th width="43%">Twelve months · square</th><th>Four quarters · landscape</th></tr>
 <tr>
-<td><img src="assets/rose.gif" alt="Animated monthly photo grid on rose paper. One image settles into each calendar month."></td>
-<td><img src="assets/ink.gif" alt="Four seasons of the same album settle onto an ink background in a landscape frame."></td>
+<td><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/rose.png"><img src="assets/rose.gif" alt="Animated monthly photo grid on rose paper. One image settles into each calendar month."></picture></td>
+<td><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ink.png"><img src="assets/ink.gif" alt="Four seasons of the same album settle onto an ink background in a landscape frame."></picture></td>
 </tr>
 <tr>
-<td><code>--layout months --shape square --theme rose --pace gentle</code> · <a href="assets/rose.png">Still</a></td>
-<td><code>--layout seasons --shape landscape --theme ink --pace gentle</code> · <a href="assets/ink.png">Still</a></td>
+<td><code>--layout months --shape square --theme rose</code> · <a href="assets/rose.png">Still</a></td>
+<td><code>--layout seasons --shape landscape --theme ink</code> · <a href="assets/ink.png">Still</a></td>
 </tr>
 </table>
+
+These flags choose the layout and colors. The GIFs use a faster editorial cut for this page. [See how the timing differs](docs/verification.md).
 
 Try **“Use my six project folders as chapters, keep each before-and-after pair together and land on the result.”** The agent can organize up to twelve custom groups, rewrite the labels and keep real album dates out of a work retrospective. [Commands and editing examples](docs/recipes.md).
 

@@ -3,7 +3,7 @@ name: yearcut
 description: Turn a local folder of photos, screenshots or video frames into a year recap, year wrap, end-of-year reel, monthly photo dump, travel montage, project retrospective or animated contact sheet. Use for the six-window shrinking photo grid, Yearcut, the month-pair Instagram format, four seasons, twelve months, custom chapters and revisions to an existing cut. Produces a local MP4, poster and editable plan with Python, Pillow and FFmpeg.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Yearcut
