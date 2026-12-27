@@ -1,0 +1,5 @@
+interface:
+  display_name: "Yearcut"
+  short_description: "Make a moving yearbook from your own photos"
+  default_prompt: "Use $yearcut to turn my local album into a year recap. Choose the lasting shots, preserve missing months, and return a local MP4 and an editable cut."
+  brand_color: "#F53C96"

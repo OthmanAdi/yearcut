@@ -1,0 +1,15 @@
+# Yearcut
+
+> Yearcut is a local photo recap and animated contact sheet skill for Codex and Claude Code. It also runs from a terminal. It turns dated photos and selected video frames into MP4 and PNG with editable JSON. No model API is required by the renderer.
+
+## Start
+
+- [Installation and examples](https://github.com/OthmanAdi/yearcut#install-yearcut)
+- [Agent instructions](https://raw.githubusercontent.com/OthmanAdi/yearcut/main/SKILL.md)
+- [Editing and file support](https://raw.githubusercontent.com/OthmanAdi/yearcut/main/docs/recipes.md)
+- [How the six-window animation works](https://raw.githubusercontent.com/OthmanAdi/yearcut/main/docs/style.md)
+- [Verification and limits](https://raw.githubusercontent.com/OthmanAdi/yearcut/main/docs/verification.md)
+
+## Commands
+
+From the repository root, use python scripts/yearcut.py doctor. Then use python scripts/yearcut.py make --media ALBUM --out NEW_FOLDER. Use --mode chapters for undated photos. Use --poster-only for a still. Preserve originals. Plans contain local filenames. No posting or account access is required.
